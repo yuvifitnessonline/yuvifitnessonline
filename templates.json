@@ -1,0 +1,281 @@
+[
+  {
+    "id": "ppl-6day-sheets",
+    "name": "6-Day Push-Pull-Legs Hypertrophy Tracker",
+    "format": "Google Sheets",
+    "categories": ["Google Sheets", "Push-Pull-Legs", "Advanced"],
+    "level": "Intermediate / Advanced",
+    "duration": "8 Weeks",
+    "daysPerWeek": "6 Days",
+    "popular": true,
+    "shortDescription": "Auto-calculating PPL workbook with weekly volume targets, RIR logging, and estimated 1RM progression charts.",
+    "features": [
+      "Automated weekly volume & muscle-group dashboard",
+      "Built-in e1RM calculator & PR highlights",
+      "Swap dropdowns with 85+ exercise library"
+    ],
+    "preview": {
+      "accent": "#2563eb",
+      "headerBg": "#eff6ff",
+      "tag": "PPL • 6D",
+      "title": "PUSH A — HYPERTROPHY",
+      "rows": [
+        ["Incline DB Press", "4", "8–10", "RIR 2"],
+        ["Flat Barbell Bench", "3", "6–8", "RIR 1"],
+        ["Lateral Raise", "4", "12–15", "RIR 0"],
+        ["Cable Tricep Push", "3", "10–12", "RIR 1"]
+      ]
+    },
+    "downloadUrl": "https://docs.google.com/spreadsheets/d/YOUR_PPL_6DAY_SHEET_ID/copy",
+    "actionLabel": "Make a Copy in Google Sheets",
+    "instructions": "Click the button below to create an editable private copy inside your own Google Drive."
+  },
+  {
+    "id": "fullbody-3day-sheets",
+    "name": "3-Day Full Body Strength Builder",
+    "format": "Google Sheets",
+    "categories": ["Google Sheets", "3-Day Split", "Beginner"],
+    "level": "Beginner",
+    "duration": "12 Weeks",
+    "daysPerWeek": "3 Days",
+    "popular": true,
+    "shortDescription": "Simple Mon-Wed-Fri full body tracker designed for steady strength gains without spending hours in the gym.",
+    "features": [
+      "Clean 45–60 minute sessions (A/B alternating)",
+      "Color-coded progressive overload cues",
+      "Weekly body-weight & adherence tracker"
+    ],
+    "preview": {
+      "accent": "#16a34a",
+      "headerBg": "#f0fdf4",
+      "tag": "FULL BODY",
+      "title": "WEEK 1 — SESSION A",
+      "rows": [
+        ["Goblet / Back Squat", "3", "8–10", "+2.5 kg"],
+        ["Push-Up / Bench", "3", "8–10", "+2.5 kg"],
+        ["Chest-Supported Row", "3", "10–12", "+1 rep"],
+        ["Plank Hold", "3", "45 sec", "Steady"]
+      ]
+    },
+    "downloadUrl": "https://docs.google.com/spreadsheets/d/YOUR_3DAY_FULLBODY_SHEET_ID/copy",
+    "actionLabel": "Make a Copy in Google Sheets",
+    "instructions": "Click below to copy this sheet directly to your Google Drive. Works great on mobile Google Sheets."
+  },
+  {
+    "id": "upper-lower-excel",
+    "name": "4-Day Upper / Lower Progressive Log",
+    "format": "Excel",
+    "categories": ["Excel", "Beginner", "Advanced"],
+    "level": "All Levels",
+    "duration": "10 Weeks",
+    "daysPerWeek": "4 Days",
+    "popular": false,
+    "shortDescription": "Balanced Excel workbook pairing compound strength lifts with targeted accessories and automatic tonnage tracking.",
+    "features": [
+      "Works offline in Excel 2019+, 365 & LibreOffice",
+      "Auto-summed session tonnage & fatigue notes",
+      "Printable single-page weekly gym layout"
+    ],
+    "preview": {
+      "accent": "#047857",
+      "headerBg": "#ecfdf5",
+      "tag": "UPPER / LOWER",
+      "title": "UPPER A — STRENGTH",
+      "rows": [
+        ["Barbell Bench Press", "4", "5", "80% 1RM"],
+        ["Weighted Pull-Up", "4", "6–8", "RIR 2"],
+        ["Overhead Press", "3", "8", "RIR 2"],
+        ["EZ-Bar Curl", "3", "12", "RIR 1"]
+      ]
+    },
+    "downloadUrl": "https://example.com/downloads/yuvifitnessonline-upper-lower-4day.xlsx",
+    "actionLabel": "Download Excel (.xlsx)",
+    "instructions": "Save the .xlsx file to your device and open it with Microsoft Excel, Numbers, or Google Sheets."
+  },
+  {
+    "id": "ppl-3day-pdf",
+    "name": "3-Day Push-Pull-Legs Printable Pack",
+    "format": "PDF",
+    "categories": ["PDF", "Push-Pull-Legs", "3-Day Split", "Beginner"],
+    "level": "Beginner / Intermediate",
+    "duration": "8 Weeks",
+    "daysPerWeek": "3 Days",
+    "popular": false,
+    "shortDescription": "Crisp, ink-friendly A4 & US Letter printable logbook for lifters who prefer pen and clipboard over phones.",
+    "features": [
+      "Zero-distraction black & charcoal print design",
+      "Built-in warm-up & RPE quick-reference key",
+      "Space for form cues, rest times & session notes"
+    ],
+    "preview": {
+      "accent": "#dc2626",
+      "headerBg": "#fef2f2",
+      "tag": "PRINT PDF",
+      "title": "DAY 2 — PULL LOG",
+      "rows": [
+        ["Lat Pulldown", "3", "10", "____ kg"],
+        ["Seated Cable Row", "3", "10–12", "____ kg"],
+        ["Face Pull", "3", "15", "____ kg"],
+        ["Hammer Curl", "2", "12", "____ kg"]
+      ]
+    },
+    "downloadUrl": "https://example.com/downloads/yuvifitnessonline-3day-ppl-printable.pdf",
+    "actionLabel": "Download Printable PDF",
+    "instructions": "Print double-sided at 100% scale or annotate directly on your tablet with any PDF app."
+  },
+  {
+    "id": "powerbuilding-excel",
+    "name": "12-Week Powerbuilding Spreadsheet",
+    "format": "Excel",
+    "categories": ["Excel", "Advanced"],
+    "level": "Advanced",
+    "duration": "12 Weeks",
+    "daysPerWeek": "5 Days",
+    "popular": true,
+    "shortDescription": "Periodized strength & hypertrophy workbook with percentage waves, RPE autoregulation, and peaking week.",
+    "features": [
+      "Automatic load calculations from your squat/bench/deadlift",
+      "Built-in Wave 1–3 progression & Week 12 deload",
+      "Visual strength trendline & tonnage charts"
+    ],
+    "preview": {
+      "accent": "#f97316",
+      "headerBg": "#fff7ed",
+      "tag": "5D POWERBUILD",
+      "title": "BLOCK 2 — WAVE 3",
+      "rows": [
+        ["Competition Squat", "4", "4", "85% / RPE 8"],
+        ["Paused Bench Press", "3", "6", "75% / RPE 7"],
+        ["Romanian Deadlift", "3", "8–10", "RIR 2"],
+        ["Hanging Leg Raise", "3", "12–15", "RIR 1"]
+      ]
+    },
+    "downloadUrl": "https://example.com/downloads/yuvifitnessonline-powerbuilding-12wk.xlsx",
+    "actionLabel": "Download Excel (.xlsx)",
+    "instructions": "Enter your conservative training maxes in the Setup tab—every session weight updates automatically."
+  },
+  {
+    "id": "beginner-gym-pdf",
+    "name": "First 8 Weeks Gym Starter Guide",
+    "format": "PDF",
+    "categories": ["PDF", "Beginner"],
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "daysPerWeek": "3 Days",
+    "popular": false,
+    "shortDescription": "Step-by-step illustrated beginner program with machine/free-weight swaps, tempo basics, and tracking sheets.",
+    "features": [
+      "Machine-friendly alternatives for busy gyms",
+      "Plain-English warm-up & progressive overload guide",
+      "8-week printable progress calendar included"
+    ],
+    "preview": {
+      "accent": "#dc2626",
+      "headerBg": "#fef2f2",
+      "tag": "STARTER PDF",
+      "title": "FIRST STEPS CHECKLIST",
+      "rows": [
+        ["Leg Press / Squat", "3", "10", "60–90s rest"],
+        ["Chest Press Machine", "3", "10", "60–90s rest"],
+        ["Seated Row Machine", "3", "12", "60s rest"],
+        ["Incline Walk", "1", "15 min", "Zone 2"]
+      ]
+    },
+    "downloadUrl": "https://example.com/downloads/yuvifitnessonline-beginner-8wk-guide.pdf",
+    "actionLabel": "Download Starter PDF",
+    "instructions": "Keep this PDF saved on your phone or print the final pages for your first 8 weeks."
+  },
+  {
+    "id": "client-checkin-sheets",
+    "name": "Personal Trainer Client Tracker",
+    "format": "Google Sheets",
+    "categories": ["Google Sheets", "Advanced"],
+    "level": "Coaches & Trainers",
+    "duration": "Ongoing",
+    "daysPerWeek": "Custom",
+    "popular": false,
+    "shortDescription": "All-in-one coaching dashboard to track client workouts, weekly check-ins, body metrics, and habit compliance.",
+    "features": [
+      "Auto-averaged weekly weight & waist trends",
+      "Red/amber/green adherence status flags",
+      "White-label friendly layout for client sharing"
+    ],
+    "preview": {
+      "accent": "#2563eb",
+      "headerBg": "#eff6ff",
+      "tag": "COACH SUITE",
+      "title": "CLIENT CHECK-IN LOG",
+      "rows": [
+        ["Body Weight Avg", "74.2 kg", "-0.4", "On Track"],
+        ["Daily Steps Avg", "9,400", "+12%", "Green"],
+        ["Sleep Quality", "7.5 hrs", "4/5", "Steady"],
+        ["Sessions Done", "4 / 4", "100%", "PR Week"]
+      ]
+    },
+    "downloadUrl": "https://docs.google.com/spreadsheets/d/YOUR_TRAINER_CLIENT_SHEET_ID/copy",
+    "actionLabel": "Make a Copy in Google Sheets",
+    "instructions": "Duplicate the master tab for each client and customize your logo or accent color in seconds."
+  },
+  {
+    "id": "home-dumbbell-3day-sheets",
+    "name": "3-Day Home Dumbbell Recomp Plan",
+    "format": "Google Sheets",
+    "categories": ["Google Sheets", "3-Day Split", "Beginner"],
+    "level": "Beginner / Intermediate",
+    "duration": "8 Weeks",
+    "daysPerWeek": "3 Days",
+    "popular": false,
+    "shortDescription": "Minimal-equipment template using only adjustable dumbbells and a bench—ideal for home gyms and travel weeks.",
+    "features": [
+      "Double-progression logic (reps before weight)",
+      "Zero barbell or cable machine requirements",
+      "Clean mobile-first checkbox completion view"
+    ],
+    "preview": {
+      "accent": "#16a34a",
+      "headerBg": "#f0fdf4",
+      "tag": "HOME 3-DAY",
+      "title": "DB FULL BODY B",
+      "rows": [
+        ["DB Romanian Deadlift", "3", "10–12", "3-1-1"],
+        ["DB Floor / Bench Press", "3", "8–12", "2-1-1"],
+        ["Single-Arm DB Row", "3", "10/side", "Pause"],
+        ["DB Overhead Carry", "3", "30 sec", "Core"]
+      ]
+    },
+    "downloadUrl": "https://docs.google.com/spreadsheets/d/YOUR_HOME_DB_SHEET_ID/copy",
+    "actionLabel": "Make a Copy in Google Sheets",
+    "instructions": "Make your copy and track reps first—only increase dumbbell load once you hit the top of the rep range."
+  },
+  {
+    "id": "ppl-advanced-excel",
+    "name": "Advanced PPL Volume & Deload Workbook",
+    "format": "Excel",
+    "categories": ["Excel", "Push-Pull-Legs", "Advanced"],
+    "level": "Advanced",
+    "duration": "6 Weeks + Deload",
+    "daysPerWeek": "6 Days",
+    "popular": false,
+    "shortDescription": "Mesocycle planner built around MEV/MRV set landmarks, automatic weekly volume escalation, and fatigue ratings.",
+    "features": [
+      "Tracks effective sets per muscle group automatically",
+      "Built-in soreness & pump readiness sliders",
+      "One-tab deload generator for Week 6"
+    ],
+    "preview": {
+      "accent": "#047857",
+      "headerBg": "#ecfdf5",
+      "tag": "MESOCYCLE",
+      "title": "VOLUME LANDMARKS",
+      "rows": [
+        ["Chest", "12 → 16", "MEV/MAV", "RIR 1–2"],
+        ["Back", "14 → 18", "MAV", "RIR 1"],
+        ["Quads", "10 → 14", "MEV", "RIR 2"],
+        ["Side Delts", "12 → 18", "MRV", "RIR 0–1"]
+      ]
+    },
+    "downloadUrl": "https://example.com/downloads/yuvifitnessonline-advanced-ppl-mesocycle.xlsx",
+    "actionLabel": "Download Excel (.xlsx)",
+    "instructions": "Adjust your starting sets on the Dashboard tab to personalize the 6-week progression curve."
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "how-to-track-workouts",
+    "category": "Training Fundamentals",
+    "readTime": "5 min read",
+    "date": "Updated 2026",
+    "title": "How to Track Workouts Without Overcomplicating It",
+    "excerpt": "Why logging just four simple numbers per set outperforms complicated fitness apps—and how to build a habit that drives real PRs.",
+    "accent": "#2563eb",
+    "icon": "sheet",
+    "recommendedTemplateId": "fullbody-3day-sheets",
+    "takeaways": [
+      "Track four columns only: Exercise, Load, Reps, and RIR (Reps in Reserve).",
+      "Standardize rest times and exercise order before comparing weeks.",
+      "Review the last session before your first working set—not after the workout."
+    ],
+    "sections": [
+      {
+        "heading": "Why Simple Logs Win Long-Term",
+        "paragraphs": [
+          "Most lifters quit workout tracking for one reason: too much friction between sets. When a spreadsheet or app forces you to log tempo, RPE, bar speed, rest intervals, and mood notes for 20 sets, you stop opening it by week three.",
+          "A clean, mobile-friendly sheet focuses strictly on progressive overload signals: did you lift more weight, perform more reps with the same form, or finish the same work with better control?"
+        ]
+      },
+      {
+        "heading": "The Four Numbers That Actually Matter",
+        "bullets": [
+          "Weight (kg or lbs): Keep units consistent and note machine stack numbers if they vary.",
+          "Reps Completed: Count only clean, full-range-of-motion reps.",
+          "RIR (Reps in Reserve): Estimate how many good reps remained before form breakdown (0–3).",
+          "Short Note: One quick cue like 'elbows tucked' or 'move up next week'."
+        ]
+      },
+      {
+        "heading": "Use Double Progression to Remove Guesswork",
+        "paragraphs": [
+          "Pick a rep range such as 3×8–10. Stay at the same weight until you complete all 3 sets for 10 crisp reps. On the very next session, add the smallest available weight jump (usually 1.25–2.5 kg) and build back up from 8 reps.",
+          "This method guarantees steady progress whether you train in a commercial gym, with home dumbbells, or as a client following a coach's Google Sheet."
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Sample 3-Week Double Progression Example (Incline DB Press, 3×8–10)",
+      "headers": ["Week", "Weight (per hand)", "Sets × Reps", "Next Step"],
+      "rows": [
+        ["Week 1", "22.5 kg", "10, 9, 8", "Hold weight, chase 10s"],
+        ["Week 2", "22.5 kg", "10, 10, 10", "Hit top range — progress!"],
+        ["Week 3", "25.0 kg", "8, 8, 8", "Build back toward 10s"]
+      ]
+    }
+  },
+  {
+    "id": "3-day-full-body-split-guide",
+    "category": "Workout Splits",
+    "readTime": "6 min read",
+    "date": "Updated 2026",
+    "title": "3-Day Full Body Split Guide: Maximum Results in 3 Hours a Week",
+    "excerpt": "How to structure Monday, Wednesday, and Friday sessions so every major muscle gets hit 3× weekly with built-in recovery.",
+    "accent": "#16a34a",
+    "icon": "calendar",
+    "recommendedTemplateId": "fullbody-3day-sheets",
+    "takeaways": [
+      "Training each muscle 2–3× per week spreads volume cleanly and boosts practice on key lifts.",
+      "Alternate an A/B template so you avoid repetitive joint fatigue while keeping movement patterns balanced.",
+      "Leave at least one rest day between every full-body session."
+    ],
+    "sections": [
+      {
+        "heading": "Who Should Run a 3-Day Full Body Split?",
+        "paragraphs": [
+          "You don't need six days in the gym to build impressive strength and muscle. A well-designed 3-day full body plan is one of the highest-ROI programs for beginners, busy professionals, athletes in-season, and anyone returning from a layoff.",
+          "Because each session hits every major movement pattern—squat, hinge, push, pull, and core—missing one workout never means skipping legs for an entire week."
+        ]
+      },
+      {
+        "heading": "The Ideal A/B Weekly Blueprint",
+        "bullets": [
+          "Monday (Session A): Quad-dominant squat, horizontal push, horizontal pull, lateral delts, core.",
+          "Wednesday (Session B): Hip-hinge (RDL), vertical push, vertical pull, hamstring/glute accessory, arms.",
+          "Friday (Session A): Repeat Session A and aim to beat Monday's reps or load by one small step."
+        ]
+      },
+      {
+        "heading": "Managing Fatigue & Session Length",
+        "paragraphs": [
+          "Cap sessions at 5 to 6 exercises (15–18 working sets total). That comfortably fits in 45–60 minutes, including warm-ups. Keep most sets at 1–2 RIR so you finish feeling energized rather than wiped out.",
+          "As your weights get heavier, simply alternate weekly focus or upgrade smoothly into our 4-Day Upper / Lower Excel log."
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Sample Alternating 2-Week Schedule",
+      "headers": ["Week", "Monday", "Wednesday", "Friday"],
+      "rows": [
+        ["Week 1", "Workout A", "Workout B", "Workout A"],
+        ["Week 2", "Workout B", "Workout A", "Workout B"]
+      ]
+    }
+  },
+  {
+    "id": "lean-bulk-basics",
+    "category": "Nutrition & Physique",
+    "readTime": "7 min read",
+    "date": "Updated 2026",
+    "title": "Lean Bulk Basics: Build Muscle Without Unnecessary Fat Gain",
+    "excerpt": "A practical framework for setting a modest calorie surplus, hitting daily protein targets, and using weekly scale averages.",
+    "accent": "#f97316",
+    "icon": "trend",
+    "recommendedTemplateId": "ppl-6day-sheets",
+    "takeaways": [
+      "Aim for a modest surplus of 200–300 kcal above maintenance—not a reckless dirty bulk.",
+      "Anchor protein at 1.6–2.2 g per kg of bodyweight across 3–5 meals daily.",
+      "Track the 7-day average scale weight, not single morning fluctuations."
+    ],
+    "sections": [
+      {
+        "heading": "Why Slower Surpluses Build Better Physiques",
+        "paragraphs": [
+          "Muscle tissue grows at a relatively fixed pace once training stimulus, sleep, and protein are dialed in. Eating 800 extra calories a day won't force double the muscle growth—it just shortens your gaining phase by adding excess body fat.",
+          "A controlled surplus lets you train hard, recover smoothly, and stay lean for 4 to 8 months of uninterrupted progressive overload."
+        ]
+      },
+      {
+        "heading": "Setting Your Daily Targets",
+        "bullets": [
+          "Calorie Surplus: Start at maintenance + 200–300 kcal/day.",
+          "Protein: 1.6–2.2 g/kg bodyweight (about 0.7–1.0 g/lb).",
+          "Target Gain Rate: 0.25%–0.5% of bodyweight per week for beginners; 0.15%–0.25% for experienced lifters.",
+          "Sleep & Steps: Protect 7–9 hours of sleep and keep daily steps consistent (7,000–10,000)."
+        ]
+      },
+      {
+        "heading": "When to Adjust Calories",
+        "paragraphs": [
+          "Weigh in under the same morning conditions 3–7 times per week and calculate the weekly average. If the average hasn't budged after two full weeks while training performance stalls, add 150 kcal primarily from carbs.",
+          "Pair your nutrition log with a structured workout template—gym PRs are the clearest proof that your surplus is actually turning into lean tissue."
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Lean Bulk Weekly Gain Checkpoints (75 kg Lifter)",
+      "headers": ["Experience Level", "Ideal Monthly Gain", "Surplus Estimate"],
+      "rows": [
+        ["Beginner (Year 1)", "0.9 – 1.2 kg / mo", "+250 – 350 kcal/day"],
+        ["Intermediate", "0.5 – 0.8 kg / mo", "+200 – 250 kcal/day"],
+        ["Advanced", "0.25 – 0.5 kg / mo", "+100 – 200 kcal/day"]
+      ]
+    }
+  }
+]

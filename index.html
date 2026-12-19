@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>yuvifitnessonline — Free Workout Templates &amp; Training Guides</title>
+  <meta
+    name="description"
+    content="Free, ready-to-use Google Sheets, Excel, and printable PDF workout templates for lifters and personal trainers. Track progressive overload, Push-Pull-Legs, 3-Day splits, and client check-ins."
+  />
+  <meta name="keywords" content="workout templates, google sheets workout tracker, excel workout log, printable pdf workout plan, push pull legs template, 3-day full body split, personal trainer client tracker, yuvifitnessonline" />
+  <meta name="author" content="yuvifitnessonline" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="yuvifitnessonline — Free Workout Templates &amp; Training Guides" />
+  <meta property="og:description" content="Download clean, auto-calculating Google Sheets, Excel, and printable PDF workout trackers built for lifters and coaches." />
+  <meta property="og:site_name" content="yuvifitnessonline" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="yuvifitnessonline — Free Workout Templates" />
+  <meta name="twitter:description" content="Modern, fast workout spreadsheets and printable training logs — free for enthusiasts and personal trainers." />
+
+  <!-- Fonts: Plus Jakarta Sans (headings) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "yuvifitnessonline",
+    "url": "https://yuvifitnessonline.com/",
+    "description": "Free Google Sheets, Excel, and printable PDF workout templates and evidence-based training guides."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are all workout templates on yuvifitnessonline really free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every Google Sheets, Excel, and printable PDF template in our library is 100% free to download and use for personal training or coaching clients."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I edit a Google Sheets template?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "After submitting your email, click the Make a Copy link. It opens a private, fully editable copy inside your own Google Drive—no permission requests required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can personal trainers use these templates with paying clients?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Absolutely. Coaches are welcome to duplicate our master spreadsheets, customize branding and exercises, and share individual copies with clients."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do the Excel workbooks work on mobile phones?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can open every .xlsx workbook in Microsoft Excel mobile, Apple Numbers, or upload it directly to Google Drive and use the Google Sheets app."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="yuvifitnessonline home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+            <path d="M8 9L16 20L24 9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16 20V25" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+            <circle cx="25" cy="8" r="2.75" fill="#f97316"/>
+          </svg>
+        </span>
+        <span class="brand-name">yuvi<span class="brand-accent">fitness</span>online</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#templates" class="nav-link">Workout Templates</a></li>
+          <li><a href="#guides" class="nav-link">Guides</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#templates" class="btn btn-primary btn-sm nav-cta">Get Free Templates</a>
+        <button
+          class="hamburger"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav aria-label="Mobile Navigation" class="container mobile-drawer-inner">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#templates" class="mobile-link">Workout Templates</a>
+        <a href="#guides" class="mobile-link">Guides</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#templates" class="btn btn-primary btn-block mobile-cta">Browse Free Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Free spreadsheets &amp; printable logs • Zero subscriptions
+          </div>
+          <h1 class="hero-title">
+            Track smarter. Lift stronger with clean <span class="text-accent">workout templates.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Professionally structured Google Sheets, Excel workbooks, and printable PDF training logs built for dedicated lifters and personal trainers who value clarity over clutter.
+          </p>
+          <div class="hero-actions">
+            <a href="#templates" class="btn btn-primary btn-lg">
+              Browse Free Templates
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path d="M10 4v12m0 0l-5-5m5 5l5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#guides" class="btn btn-secondary btn-lg">Read Training Guides</a>
+          </div>
+
+          <ul class="hero-trust" aria-label="Template highlights">
+            <li>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Google Sheets, Excel &amp; PDF
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Auto-calculating formulas
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Coach &amp; client friendly
+            </li>
+          </ul>
+        </div>
+
+        <!-- Crisp UI Preview Visual (zero broken external images, instant load) -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="preview-window">
+            <div class="preview-window-bar">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="window-title">6-Day PPL Hypertrophy Tracker.gsheet</span>
+              <span class="badge badge-sheets badge-xs">Google Sheets</span>
+            </div>
+            <div class="preview-window-body">
+              <div class="mock-kpi-row">
+                <div class="mock-kpi">
+                  <span class="mock-kpi-label">Weekly Sets</span>
+                  <strong class="mock-kpi-val">68</strong>
+                </div>
+                <div class="mock-kpi">
+                  <span class="mock-kpi-label">Total Volume</span>
+                  <strong class="mock-kpi-val">14,820 kg</strong>
+                </div>
+                <div class="mock-kpi mock-kpi-accent">
+                  <span class="mock-kpi-label">PRs This Block</span>
+                  <strong class="mock-kpi-val">+6</strong>
+                </div>
+              </div>
+
+              <div class="mock-table">
+                <div class="mock-row mock-head">
+                  <span>Exercise</span>
+                  <span>Sets</span>
+                  <span>Reps</span>
+                  <span>RIR</span>
+                  <span>Est. 1RM</span>
+                </div>
+                <div class="mock-row">
+                  <span class="strong">Incline DB Press</span>
+                  <span>4</span>
+                  <span>10, 10, 9, 8</span>
+                  <span>1</span>
+                  <span class="pill-blue">39.5 kg</span>
+                </div>
+                <div class="mock-row">
+                  <span class="strong">Barbell Bench</span>
+                  <span>3</span>
+                  <span>6, 6, 6</span>
+                  <span>2</span>
+                  <span class="pill-blue">102.0 kg</span>
+                </div>
+                <div class="mock-row">
+                  <span class="strong">Cable Lateral Raise</span>
+                  <span>4</span>
+                  <span>15, 14, 13, 12</span>
+                  <span>0</span>
+                  <span class="pill-green">↑ +2 reps</span>
+                </div>
+                <div class="mock-row">
+                  <span class="strong">Tricep Rope Push</span>
+                  <span>3</span>
+                  <span>12, 12, 11</span>
+                  <span>1</span>
+                  <span class="pill-green">Ready ↑</span>
+                </div>
+              </div>
+
+              <div class="mock-footer-note">
+                <span class="spark-bar">
+                  <i style="height:40%"></i>
+                  <i style="height:56%"></i>
+                  <i style="height:50%"></i>
+                  <i style="height:68%"></i>
+                  <i style="height:78%"></i>
+                  <i style="height:92%"></i>
+                </span>
+                <span>Progressive overload trend • Weeks 1–6</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-chip chip-bottom">
+            <span class="chip-icon" aria-hidden="true">⚡</span>
+            <div>
+              <strong>Instant Make a Copy</strong>
+              <span>Private to your Google Drive</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Stats / Strip -->
+    <section class="stats-strip" aria-label="Library overview">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong class="stat-number" id="statTemplateCount">9+</strong>
+          <span class="stat-label">Ready-to-use templates</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-number">3</strong>
+          <span class="stat-label">Formats: Sheets, Excel &amp; PDF</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-number">100%</strong>
+          <span class="stat-label">Free for lifters &amp; coaches</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-number">&lt; 30s</strong>
+          <span class="stat-label">Setup from download to gym</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workout Templates Library -->
+    <section class="section section-muted" id="templates">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Template Library</span>
+          <h2 class="section-title">Free Workout Templates &amp; Trackers</h2>
+          <p class="section-subtitle">
+            Filter by format, split, or experience level—then grab your free Google Sheet, Excel workbook, or printable PDF in seconds.
+          </p>
+        </div>
+
+        <!-- Toolbar: Search + Filter Tabs -->
+        <div class="library-controls">
+          <div class="search-row">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="2"/>
+                <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <input
+                type="search"
+                id="templateSearch"
+                class="search-input"
+                placeholder="Search templates (e.g., PPL, dumbbell, Excel, beginner...)"
+                aria-label="Search workout templates"
+                autocomplete="off"
+              />
+              <button type="button" class="search-clear" id="clearSearch" aria-label="Clear search" hidden>
+                &times;
+              </button>
+            </div>
+            <div class="result-meta" id="resultCount" aria-live="polite">Loading templates...</div>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter templates by category" id="filterTabs">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="All">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Google Sheets">Google Sheets</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Excel">Excel</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="PDF">PDF</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Push-Pull-Legs">Push-Pull-Legs</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="3-Day Split">3-Day Split</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Beginner">Beginner</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="Advanced">Advanced</button>
+          </div>
+        </div>
+
+        <!-- Template Card Grid (populated via JS from templates.json) -->
+        <div class="templates-grid" id="templatesGrid" aria-live="polite">
+          <!-- Loading skeletons shown briefly before JS renders -->
+          <div class="card-skeleton" aria-hidden="true"></div>
+          <div class="card-skeleton" aria-hidden="true"></div>
+          <div class="card-skeleton" aria-hidden="true"></div>
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>No matching templates found</h3>
+          <p>Try a different keyword or switch back to <strong>All</strong> categories.</p>
+          <button type="button" class="btn btn-secondary" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+
+        <!-- Error State -->
+        <div class="empty-state" id="errorState" hidden>
+          <h3>Couldn't load templates</h3>
+          <p id="errorMessage">Please check your connection or reload the page.</p>
+          <button type="button" class="btn btn-primary" id="retryLoadBtn">Try Again</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why yuvifitnessonline -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="section-kicker">Built for Consistency</span>
+          <h2 class="section-title">No bloated apps. Just proven training systems.</h2>
+          <p class="about-lead">
+            <strong>yuvifitnessonline</strong> was built to give everyday lifters and independent personal trainers clean, reliable spreadsheets that stay out of your way while keeping every rep accountable.
+          </p>
+          <p class="about-body">
+            Whether you prefer logging sets on your phone with Google Sheets, tracking offline in Excel, or printing a crisp PDF logbook for your gym clipboard, every template is structured around progressive overload, recovery, and simplicity.
+          </p>
+
+          <div class="about-steps">
+            <div class="step-row">
+              <span class="step-num">01</span>
+              <div>
+                <h3>Pick your split &amp; format</h3>
+                <p>Choose from Push-Pull-Legs, 3-Day Full Body, Upper/Lower, Home Dumbbell, or Coach Suite trackers.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <span class="step-num">02</span>
+              <div>
+                <h3>Unlock your free copy</h3>
+                <p>Enter your name and email once to immediately unlock the direct download or Google Sheets copy link.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <span class="step-num">03</span>
+              <div>
+                <h3>Log, progress &amp; beat last week</h3>
+                <p>Built-in volume checks, RIR cues, and simple calculators keep your training moving forward week after week.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cards">
+          <article class="feature-tile">
+            <div class="tile-icon tile-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M4 10h16M10 10v10" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>Clean Spreadsheet Design</h3>
+            <p>Readable typography, mobile-friendly columns, and locked formula hints so you never accidentally break your sheet.</p>
+          </article>
+
+          <article class="feature-tile">
+            <div class="tile-icon tile-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <path d="M4 17l5-5 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Built Around Overload</h3>
+            <p>Every plan highlights weekly progress with double progression, estimated 1RM, and simple deload checkpoints.</p>
+          </article>
+
+          <article class="feature-tile">
+            <div class="tile-icon tile-orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <path d="M16 11a4 4 0 11-8 0 4 4 0 018 0z" stroke="currentColor" stroke-width="2"/>
+                <path d="M4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Ready for Personal Trainers</h3>
+            <p>Duplicate, customize, and share clean check-in logs with your online or in-person coaching clients at zero cost.</p>
+          </article>
+
+          <article class="feature-tile">
+            <div class="tile-icon tile-slate" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+                <path d="M13 3L4 14h6l-1 7 9-11h-6l1-7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Fast &amp; Privacy-Friendly</h3>
+            <p>No paywalls, no intrusive logins, and no bloated app installs. Your workout history stays inside your own files.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fitness Guides / Blog Section -->
+    <section class="section section-muted" id="guides">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Fitness Guides</span>
+          <h2 class="section-title">Practical guides to pair with your log</h2>
+          <p class="section-subtitle">
+            Short, no-fluff reads covering progressive overload, split design, and sustainable nutrition.
+          </p>
+        </div>
+
+        <div class="guides-grid" id="guidesGrid">
+          <!-- Populated cleanly from guides.json via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="section-kicker">FAQ</span>
+          <h2 class="section-title">Common questions</h2>
+          <p class="section-subtitle">
+            Everything you need to know about copying, customizing, and using yuvifitnessonline workout templates.
+          </p>
+          <a href="#contact" class="btn btn-secondary btn-sm">Still have a question? Contact us</a>
+        </div>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+              <span>Are all workout templates really free?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel is-open" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="accordion-body">
+                Yes — every Google Sheets, Excel, and printable PDF template in our library is completely free for personal training and coaching use. Simply enter your name and email to unlock the instant link.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+              <span>How do I edit a Google Sheets template without requesting access?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="accordion-body">
+                After unlocking a Google Sheets template, click <strong>Make a Copy in Google Sheets</strong>. It automatically creates a private, editable copy inside your own Google Drive so you can edit weights, swap exercises, and track progress immediately.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+              <span>Can I use these templates on my phone at the gym?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <div class="accordion-body">
+                Definitely. Every sheet is laid out with concise columns so you can tap in reps and loads comfortably using the free Google Sheets or Microsoft Excel mobile apps. Printable PDFs are formatted cleanly for A4 and US Letter clipboards too.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+              <span>Can personal trainers share these with paying clients?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <div class="accordion-body">
+                Yes. Personal trainers and online coaches are welcome to customize these templates with their own branding, exercise selections, and client details. We only ask that you do not resell the unmodified blank files publicly.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+              <span>Do I need to install macros or paid software?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <div class="accordion-body">
+                No macros or paid plugins are required. Our spreadsheets rely solely on standard formulas compatible with Google Sheets, Microsoft Excel 2019+/365, Apple Numbers, and LibreOffice Calc.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
+              <span>What do you do with my email address?</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="faq-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <div class="accordion-body">
+                We only use your email to deliver template updates and occasional practical training resources. We never sell or rent your data, and you can unsubscribe anytime with a single reply. See our <button type="button" class="inline-link" data-legal="privacy">Privacy Policy</button> for details.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-muted" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-kicker">Contact &amp; Requests</span>
+            <h2 class="section-title">Need a custom workout template?</h2>
+            <p class="section-subtitle">
+              Have a question about a spreadsheet, spotted a formula issue, or want to suggest a new split for the library? Send a quick note.
+            </p>
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="none">
+                    <rect x="2.5" y="4.5" width="15" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M3 5.5l7 5 7-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Email</span>
+                  <a href="mailto:hello@yuvifitnessonline.com" class="detail-value">hello@yuvifitnessonline.com</a>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <span class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="none">
+                    <circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M10 6v4.2l2.8 1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Response Time</span>
+                  <span class="detail-value">Usually within 1–2 business days</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" name="name" placeholder="e.g., Arjun Mehta" required />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us which template or training split you're looking for..." required></textarea>
+            </div>
+            <div class="form-feedback" id="contactFeedback" aria-live="polite"></div>
+            <button type="submit" class="btn btn-primary btn-block" id="contactSubmitBtn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="20" height="20" fill="none">
+                <path d="M8 9L16 20L24 9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 20V25" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+                <circle cx="25" cy="8" r="2.75" fill="#f97316"/>
+              </svg>
+            </span>
+            <span class="brand-name">yuvi<span class="brand-accent">fitness</span>online</span>
+          </a>
+          <p class="footer-desc">
+            Clean, fast, free workout spreadsheets and printable training logs built for lifters and personal trainers.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Templates</h4>
+          <ul>
+            <li><a href="#templates" data-quick-filter="Google Sheets">Google Sheets</a></li>
+            <li><a href="#templates" data-quick-filter="Excel">Excel Workbooks</a></li>
+            <li><a href="#templates" data-quick-filter="PDF">Printable PDFs</a></li>
+            <li><a href="#templates" data-quick-filter="Push-Pull-Legs">Push-Pull-Legs</a></li>
+            <li><a href="#templates" data-quick-filter="3-Day Split">3-Day Splits</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#guides">Fitness Guides</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Request a Template</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal &amp; Contact</h4>
+          <ul>
+            <li><button type="button" class="footer-link-btn" data-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" class="footer-link-btn" data-legal="terms">Terms of Use</button></li>
+            <li><a href="mailto:hello@yuvifitnessonline.com">hello@yuvifitnessonline.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> yuvifitnessonline. All rights reserved.</p>
+        <p class="footer-note">Built for general educational &amp; fitness tracking purposes. Consult a qualified professional before starting a new exercise program.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Email-Gated Download Modal -->
+  <div class="modal-backdrop" id="downloadModal" role="dialog" aria-modal="true" aria-labelledby="downloadModalTitle" hidden>
+    <div class="modal-dialog modal-sm">
+      <button type="button" class="modal-close" data-close-modal="downloadModal" aria-label="Close download dialog">&times;</button>
+
+      <!-- Step 1: Lead Capture Form -->
+      <div id="downloadFormView">
+        <div class="modal-header-badge">
+          <span class="badge" id="modalFormatBadge">Google Sheets</span>
+          <span class="modal-meta-pill" id="modalMetaPill">8 Weeks • 6 Days</span>
+        </div>
+        <h2 class="modal-title" id="downloadModalTitle">Download Free Template</h2>
+        <p class="modal-desc">
+          Enter your name and email below to immediately unlock <strong id="modalTemplateName">this template</strong>.
+        </p>
+
+        <form id="leadForm" class="modal-form" novalidate>
+          <div class="form-group">
+            <label for="leadName">First Name</label>
+            <input type="text" id="leadName" name="name" placeholder="Your first name" autocomplete="given-name" required />
+            <span class="field-error" id="leadNameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="leadEmail">Email Address</label>
+            <input type="email" id="leadEmail" name="email" placeholder="you@example.com" autocomplete="email" required />
+            <span class="field-error" id="leadEmailError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg" id="leadSubmitBtn">
+            <span class="btn-label">Unlock Free Download</span>
+            <span class="btn-spinner" aria-hidden="true" hidden></span>
+          </button>
+          <p class="modal-privacy">
+            100% free. Zero spam. Read our <button type="button" class="inline-link" data-legal="privacy">Privacy Policy</button>.
+          </p>
+        </form>
+      </div>
+
+      <!-- Step 2: Unlocked Download Link -->
+      <div id="downloadSuccessView" hidden>
+        <div class="success-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+            <path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h2 class="modal-title">Your template is ready!</h2>
+        <p class="modal-desc" id="successLeadGreeting">
+          Thanks! Click below to access <strong id="successTemplateName">your template</strong>.
+        </p>
+        <p class="success-instructions" id="successInstructions"></p>
+
+        <div class="success-actions">
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-block btn-lg"
+            id="directDownloadLink"
+          >
+            Open / Download Template
+          </a>
+          <button type="button" class="btn btn-secondary btn-block" id="copyLinkBtn">
+            Copy Link to Clipboard
+          </button>
+        </div>
+
+        <p class="webhook-note" id="webhookNote" hidden></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article / Guide Reader Modal -->
+  <div class="modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle" hidden>
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" data-close-modal="guideModal" aria-label="Close article">&times;</button>
+      <article class="article-reader" id="guideReaderContent">
+        <!-- Populated dynamically via JS -->
+      </article>
+    </div>
+  </div>
+
+  <!-- Legal Modal (Privacy Policy / Terms) -->
+  <div class="modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" hidden>
+    <div class="modal-dialog modal-md">
+      <button type="button" class="modal-close" data-close-modal="legalModal" aria-label="Close legal dialog">&times;</button>
+      <div class="article-reader" id="legalContent">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
